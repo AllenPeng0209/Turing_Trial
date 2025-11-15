@@ -1,0 +1,13 @@
+{
+  "name": "turing_trial-backend",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@8.15.8",
+  "scripts": {
+    "dev": "pnpm run --parallel --stream dev --filter './*-service' --filter ./api-gateway",
+    "build": "pnpm -r run build",
+    "lint": "pnpm -r run lint",
+    "test": "pnpm -r run test",
+    "format": "pnpm -r run format"
+  }
+}

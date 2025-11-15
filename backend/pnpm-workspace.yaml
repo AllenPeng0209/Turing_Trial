@@ -1,0 +1,9 @@
+packages:
+  - "common"
+  - "api-gateway"
+  - "user-service"
+  - "room-service"
+  - "game-service"
+  - "chat-service"
+  - "ai-service"
+  - "realtime-service"

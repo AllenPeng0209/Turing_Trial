@@ -1,6 +1,6 @@
 # API 契约与事件设计（MVP）
 
-> 本文定义 DreamBoy /「图灵杀」MVP 阶段的主要 HTTP API 与 WebSocket 事件，用于客户端与服务端对齐接口。  
+> 本文定义 turing_trial /「图灵杀」MVP 阶段的主要 HTTP API 与 WebSocket 事件，用于客户端与服务端对齐接口。  
 
 ---
 
